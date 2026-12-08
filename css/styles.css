@@ -1,10 +1,10 @@
 body {
   margin: 0;
-  font-family: 'Comic Sans MS', cursive;
+  font-family: 'Comic Sans MS';
   color: #000000;
 }
 header {
-  font-family: 'Comic Sans MS', cursive;
+  font-family: 'Comic Sans MS';
   padding: 10px;
   text-align: center;
   background: #585656;
@@ -45,7 +45,7 @@ header {
   border:none;
   padding:8px;
   border-radius:8px;
-  font-family: 'Comic Sans MS', cursive;
+  font-family: 'Comic Sans MS';
 }
 .moon img {
   border-radius: 10px;
