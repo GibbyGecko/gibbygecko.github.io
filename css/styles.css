@@ -11,6 +11,14 @@ header {
   color: white;
 }
 
+footer {
+  font-family: "Comic Relief", system-ui;
+  padding: 10px;
+  text-align: center;
+  background: #585656;
+  color: white;
+}
+
 .moon {
   display: grid;
   place-items: center;
@@ -20,6 +28,8 @@ header {
   background-size: cover;
   background-position: center;
   color: aliceblue;
+  padding-top: 40px;
+  padding-bottom: 80px;
 }
 
 .moon h2 {
