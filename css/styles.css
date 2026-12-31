@@ -64,7 +64,7 @@ footer {
   margin-right: auto;
   margin-top: 30px;
   margin-bottom: 30px;
-  border: 10px solid #04AA6D;;
+  border: 10px solid #04AA6D;
 }
 
 h1 {
@@ -88,7 +88,13 @@ h1 {
 .child {
   width: 20%;
   display: inline-block;
-  border: 5px solid rgb(188, 38, 38);
-  padding: 1rem 1rem;
+  margin: 10px;
+  background:#04AA6D;
+  color:white;
+  text-align: center;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  font-family: "Comic Relief", system-ui;
   vertical-align: middle;
 }
