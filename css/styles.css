@@ -33,14 +33,20 @@ footer {
 }
 
 .moon h2 {
-  padding: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 2px;
+  padding-bottom: 2px;
   border: 0px;
   margin: 0px;
   font-size: 30px;
   text-align: center;
 }
 .moon p  {
-  padding: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 2px;
+  padding-bottom: 2px;
   border: 0px;
   margin: 0px;
   text-align: center;
