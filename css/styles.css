@@ -82,14 +82,13 @@ h1 {
 
 
 .parent {
-  border: 1px solid black;
-  width: 80%;
+  width:100%;
   text-align: center;
 }
 .child {
   width: 20%;
   display: inline-block;
-  border: 1px solid red;
+  border: 5px solid rgb(188, 38, 38);
   padding: 1rem 1rem;
   vertical-align: middle;
 }
