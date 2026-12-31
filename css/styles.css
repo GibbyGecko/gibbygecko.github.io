@@ -79,3 +79,17 @@ h1 {
   padding: 50px;
   margin: 10px
 }
+
+
+.parent {
+  border: 1px solid black;
+  width: 80%;
+  text-align: center;
+}
+.child {
+  width: 20%;
+  display: inline-block;
+  border: 1px solid red;
+  padding: 1rem 1rem;
+  vertical-align: middle;
+}
